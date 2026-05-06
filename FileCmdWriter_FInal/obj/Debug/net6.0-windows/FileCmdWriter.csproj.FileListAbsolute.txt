@@ -1,0 +1,14 @@
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\bin\Debug\net6.0-windows\HFM-Assistant.exe
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\bin\Debug\net6.0-windows\HFM-Assistant.deps.json
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\bin\Debug\net6.0-windows\HFM-Assistant.runtimeconfig.json
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\bin\Debug\net6.0-windows\HFM-Assistant.dll
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\bin\Debug\net6.0-windows\HFM-Assistant.pdb
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\FileCmdWriter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\FileCmdWriter.AssemblyInfoInputs.cache
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\FileCmdWriter.AssemblyInfo.cs
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\FileCmdWriter.csproj.CoreCompileInputs.cache
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\HFM-Assistant.dll
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\refint\HFM-Assistant.dll
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\HFM-Assistant.pdb
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\FileCmdWriter.genruntimeconfig.cache
+C:\Users\Jafor Ahmed\Desktop\FileCmdWriter\obj\Debug\net6.0-windows\ref\HFM-Assistant.dll
